@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pixel Force — Digital Agency in Lahore | Premium Websites, E-commerce & Shorts</title>
+<meta name="description" content="Pixel Force is a digital agency in Lahore. We build premium business websites, online stores, WhatsApp ordering systems, Google Business Profiles and 30-day Shorts & Reels packages. Free homepage demo first.">
+<meta property="og:title" content="Pixel Force — Digital Agency Portfolio">
+<meta property="og:description" content="Premium websites that turn visitors into WhatsApp enquiries. Free homepage demo first.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%239f1239'/%3E%3Cstop offset='1' stop-color='%23d9b36c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='url(%23g)'/%3E%3Cpath d='M22 47V17h12a10 10 0 0 1 0 20h-7v10z' fill='white'/%3E%3Crect x='45' y='13' width='7' height='7' rx='2' fill='%23f0d9a0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#160709; --ink2:#220b10; --paper:#f6f3ec; --card:#ffffff;
+  --burgundy:#9f1239; --gold:#e8c987; --champagne:#f0d9a0; --amber:#c99b55;
+  --muted:#7a6560; --line:rgba(22,7,9,.1); --radius:24px;
+  --shadow:0 24px 60px rgba(22,7,9,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.display{font-family:'Sora',sans-serif;line-height:1.08;letter-spacing:-.02em}
+.serif{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.wrap{width:min(1200px,92%);margin:0 auto}
+::selection{background:var(--champagne)}
+
+/* ---------- Nav ---------- */
+nav{position:fixed;inset:14px 0 auto;z-index:50}
+.nav-in{width:min(1200px,94%);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  background:rgba(246,243,236,.82);backdrop-filter:blur(16px);border:1px solid var(--line);
+  border-radius:999px;padding:10px 12px 10px 20px;box-shadow:0 10px 34px rgba(22,7,9,.08)}
+.logo{display:flex;align-items:center;gap:11px;font-family:'Sora';font-weight:800;font-size:1.05rem}
+.logo-mark{width:46px;height:46px;flex:none;display:block;filter:drop-shadow(0 10px 22px rgba(159,18,57,.45));transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.logo:hover .logo-mark{transform:rotate(-6deg) scale(1.08)}
+.logo-mark svg{width:100%;height:100%;display:block}
+.logo .word{font-size:1.18rem;letter-spacing:-.01em}
+.logo .word em{font-style:normal;background:linear-gradient(92deg,var(--burgundy),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small{display:block;font-family:'Inter';font-weight:600;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.nav-links{display:flex;gap:28px;font-weight:600;font-size:.92rem}
+.nav-links a{opacity:.75;transition:.2s}.nav-links a:hover{opacity:1;color:var(--burgundy)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:.95rem;border-radius:999px;
+  padding:13px 24px;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{box-shadow:0 14px 30px rgba(22,7,9,.3)}
+.btn-gold{background:var(--champagne);color:var(--ink)}.btn-gold:hover{box-shadow:0 14px 30px rgba(190,150,80,.45)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:#fff}
+.btn-outline{background:#fff;border-color:var(--line);color:var(--ink)}
+.nav-cta{padding:11px 20px}
+.burger{display:none;background:none;border:0;font-size:1.5rem;cursor:pointer;padding:6px 10px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;background:var(--ink);color:#fff;padding:168px 0 0;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(720px 460px at 82% -6%,rgba(159,18,57,.55),transparent 62%),
+             radial-gradient(640px 420px at 4% 30%,rgba(217,179,108,.34),transparent 60%),
+             radial-gradient(520px 380px at 55% 115%,rgba(240,217,160,.16),transparent 62%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-bottom:74px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px;color:#f7f1dc}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--champagne);box-shadow:0 0 0 5px rgba(240,217,160,.18);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(240,217,160,.05)}}
+.hero h1{font-size:clamp(2.7rem,6.2vw,4.9rem);font-weight:800;margin:26px 0 20px}
+.hero h1 .grad{background:linear-gradient(92deg,var(--gold),var(--burgundy) 55%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .serif{color:var(--champagne)}
+.hero p.lead{font-size:clamp(1.02rem,1.6vw,1.18rem);color:#f3e9d7;max-width:560px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 30px}
+.hero-proof{display:flex;flex-wrap:wrap;gap:10px 26px;color:#e3d3c8;font-size:.92rem;font-weight:600}
+.hero-proof b{color:#fff}
+.stars{color:#ffc531;letter-spacing:2px}
+
+/* hero visual */
+.hero-visual{position:relative}
+.mock{background:linear-gradient(160deg,#2a0e14,#1c090e);border:1px solid rgba(255,255,255,.14);border-radius:26px;
+  padding:16px;box-shadow:0 40px 90px rgba(0,0,0,.55);transform:rotate(2deg)}
+.mock-bar{display:flex;gap:7px;padding:2px 4px 14px}
+.mock-bar i{width:11px;height:11px;border-radius:50%;background:#4a2430}
+.mock-bar i:first-child{background:var(--amber)}.mock-bar i:nth-child(2){background:#ffc531}.mock-bar i:nth-child(3){background:var(--champagne)}
+.mock-screen{border-radius:16px;padding:26px;background:
+  radial-gradient(420px 240px at 85% 0%,rgba(159,18,57,.65),transparent 65%),
+  radial-gradient(360px 220px at 0% 100%,rgba(217,179,108,.5),transparent 65%),#200b11;min-height:330px}
+.mock-screen .tag{font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--champagne)}
+.mock-screen h3{font-size:1.9rem;margin:12px 0 10px;max-width:300px}
+.mock-screen p{color:#ead9c4;font-size:.9rem;max-width:300px}
+.mock-btn{display:inline-block;margin-top:18px;background:var(--champagne);color:var(--ink);font-weight:800;font-size:.85rem;padding:11px 20px;border-radius:999px}
+.mock-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:24px}
+.mock-cards div{height:64px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1)}
+.float-chip{position:absolute;background:#fff;color:var(--ink);border-radius:16px;padding:13px 17px;box-shadow:var(--shadow);
+  font-weight:700;font-size:.88rem;display:flex;align-items:center;gap:10px;animation:float 5s ease-in-out infinite}
+.float-chip small{display:block;color:var(--muted);font-weight:600;font-size:.74rem}
+.chip-wa{left:-34px;bottom:64px}.chip-rating{right:-14px;top:-24px;animation-delay:1.4s}
+.wa-ico{width:36px;height:36px;border-radius:50%;background:#25d366;display:grid;place-items:center;color:#fff;font-size:1.05rem;flex:none}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+/* marquee */
+.marquee{position:relative;border-top:1px solid rgba(255,255,255,.12);padding:20px 0;overflow:hidden;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:0;animation:scroll 26s linear infinite}
+.marquee span{font-family:'Sora';font-weight:700;font-size:1rem;letter-spacing:.06em;text-transform:uppercase;color:#c4a49a;padding:0 26px}
+.marquee span::after{content:"✦";color:var(--champagne);margin-left:52px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- Sections ---------- */
+section{padding:104px 0}
+.sec-head{max-width:720px;margin-bottom:52px}
+.sec-head .kicker{font-size:.78rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--burgundy)}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.1rem);font-weight:800;margin:14px 0 14px}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+.reveal{opacity:1;transform:none}
+.reveal.in{animation:rise .7s ease both}
+@keyframes rise{from{transform:translateY(18px)}to{transform:none}}
+
+/* work */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.filters button{font-family:'Inter';font-weight:700;font-size:.9rem;padding:10px 20px;border-radius:999px;cursor:pointer;
+  background:#fff;border:1px solid var(--line);transition:.2s}
+.filters button:hover{border-color:var(--ink)}
+.filters button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.project{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .3s,box-shadow .3s}
+.project:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.project.hide{display:none}
+.shot{height:250px;position:relative;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(18,6,8,.55))}
+.shot .browser{position:absolute;top:16px;left:16px;right:16px;height:150px;border-radius:14px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(4px);padding:14px}
+.shot .browser i{display:block;height:9px;border-radius:99px;background:rgba(255,255,255,.55);margin-bottom:9px}
+.shot .browser i:nth-child(1){width:42%;height:15px;background:rgba(255,255,255,.9)}
+.shot .browser i:nth-child(2){width:68%}.shot .browser i:nth-child(3){width:52%}
+.shot .browser em{display:inline-block;margin-top:8px;font-style:normal;font-weight:800;font-size:.72rem;background:var(--champagne);color:var(--ink);padding:6px 13px;border-radius:99px}
+.shot h3{position:relative;z-index:1;font-size:1.55rem}
+.shot .cat{position:relative;z-index:1;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.9}
+.s1{background:linear-gradient(135deg,#2a0e14,#7f1d2d 55%,#d9b36c)}
+.s2{background:linear-gradient(135deg,#160709,#9f1239 60%,#c99b55)}
+.s3{background:linear-gradient(135deg,#241016,#8a4a3a 60%,#f0d9a0)}
+.s4{background:linear-gradient(135deg,#3a2a08,#b97f16 55%,#ffc531)}
+.s5{background:linear-gradient(135deg,#2a0e14,#b91c3f 60%,#f0d9a0)}
+.s6{background:linear-gradient(135deg,#160709,#9f1239 60%,#c99b55)}
+.project-body{padding:24px 26px 28px}
+.project-body p{color:var(--muted);font-size:.97rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tags span{font-size:.76rem;font-weight:700;background:var(--paper);border:1px solid var(--line);padding:5px 12px;border-radius:99px}
+.result{display:flex;gap:10px;align-items:flex-start;font-weight:700;font-size:.93rem}
+.result::before{content:"✓";color:#fff;background:#22a35a;width:21px;height:21px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;flex:none;margin-top:2px}
+
+/* services */
+.services{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.services::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 100% 0%,rgba(159,18,57,.4),transparent 60%),radial-gradient(600px 400px at 0% 100%,rgba(217,179,108,.28),transparent 60%)}
+.services .wrap{position:relative}
+.services .sec-head p{color:#e3d3c8}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:26px;transition:.3s}
+.svc:hover{background:rgba(255,255,255,.09);transform:translateY(-5px);border-color:rgba(240,217,160,.5)}
+.svc .ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem;margin-bottom:18px;
+  background:linear-gradient(135deg,var(--burgundy),var(--gold))}
+.svc h3{font-size:1.08rem;margin-bottom:9px}
+.svc p{color:#e3d3c8;font-size:.9rem}
+
+/* process + stats */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;position:relative}
+.step::before{counter-increment:step;content:"0" counter(step);font-family:'Sora';font-weight:800;font-size:2.6rem;
+  background:linear-gradient(120deg,var(--burgundy),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;display:block;margin-bottom:14px}
+.step h3{font-size:1.1rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.93rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px}
+.stat{text-align:center;background:var(--ink);color:#fff;border-radius:20px;padding:34px 16px}
+.stat b{font-family:'Sora';font-size:2.3rem;display:block}
+.stat b em{font-style:normal;color:var(--champagne)}
+.stat span{color:#e3d3c8;font-size:.88rem;font-weight:600}
+
+/* packages */
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.pkg{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px;display:flex;flex-direction:column}
+.pkg.featured{background:var(--ink);color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.pkg.featured::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 260px at 100% 0%,rgba(159,18,57,.55),transparent 62%)}
+.pkg.featured>*{position:relative}
+.pkg .badge{align-self:flex-start;background:var(--champagne);color:var(--ink);font-weight:800;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 13px;border-radius:99px;margin-bottom:18px}
+.pkg h3{font-size:1.35rem;margin-bottom:8px}
+.pkg .for{color:var(--muted);font-size:.93rem;margin-bottom:22px}
+.pkg.featured .for{color:#e3d3c8}
+.pkg ul{list-style:none;margin-bottom:28px;flex:1}
+.pkg li{padding:8px 0 8px 30px;position:relative;font-size:.95rem;border-bottom:1px dashed var(--line)}
+.pkg.featured li{border-color:rgba(255,255,255,.16)}
+.pkg li::before{content:"✓";position:absolute;left:0;color:#22a35a;font-weight:800}
+.pkg.featured li::before{color:var(--champagne)}
+.pkg .btn{justify-content:center}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:18px;margin-bottom:12px;overflow:hidden}
+.faq-item button{width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:'Sora';font-weight:700;
+  font-size:1.02rem;padding:22px 26px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-item button span{transition:transform .3s;color:var(--burgundy);font-size:1.3rem;flex:none}
+.faq-item.open button span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 26px 24px;color:var(--muted)}
+
+/* contact */
+.contact{background:linear-gradient(140deg,var(--burgundy),#5c1224 55%,var(--ink2));color:#fff;border-radius:36px;
+  padding:clamp(36px,6vw,68px);display:grid;grid-template-columns:1.05fr .95fr;gap:52px;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 340px at 100% 0%,rgba(240,217,160,.28),transparent 60%)}
+.contact>*{position:relative}
+.contact h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:800;margin-bottom:16px}
+.contact p{color:#f3ecd8;max-width:460px}
+.contact-points{margin-top:30px;display:grid;gap:14px;font-weight:600}
+.contact-points div{display:flex;gap:12px;align-items:center}
+.contact-points .ic{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.14);display:grid;place-items:center;flex:none}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:30px;box-shadow:var(--shadow)}
+form h3{font-size:1.25rem;margin-bottom:6px}
+form p{color:var(--muted);font-size:.9rem;margin-bottom:20px}
+label{font-weight:700;font-size:.85rem;display:block;margin:14px 0 6px}
+input,select,textarea{width:100%;font-family:'Inter';font-size:.96rem;padding:13px 15px;border:1.5px solid var(--line);
+  border-radius:13px;background:var(--paper);outline:none;transition:border .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--burgundy);background:#fff}
+textarea{resize:vertical;min-height:84px}
+form .btn{width:100%;justify-content:center;margin-top:22px;background:#22a35a;color:#fff;font-size:1rem;padding:16px}
+form .btn:hover{box-shadow:0 14px 30px rgba(34,163,90,.4)}
+
+footer{padding:56px 0 110px}
+.foot{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:34px}
+.foot p{color:var(--muted);font-size:.9rem}
+.foot-links{display:flex;gap:24px;font-weight:600;font-size:.92rem}
+.foot-links a:hover{color:var(--burgundy)}
+
+/* mobile bar */
+.mobile-bar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(22,7,9,.92);
+  backdrop-filter:blur(12px);border-radius:999px;padding:8px;gap:8px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.mobile-bar a{flex:1;text-align:center;font-weight:800;font-size:.92rem;padding:13px 8px;border-radius:999px;color:#fff}
+.mobile-bar a.wa{background:#25d366;color:#fff}
+.mobile-bar a.demo{background:var(--champagne);color:var(--ink)}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1020px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .process-grid,.stats{grid-template-columns:repeat(2,1fr)}
+  .pkg-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+  .hero-grid{grid-template-columns:1fr;gap:64px}
+  .hero-visual{max-width:520px}
+  .contact{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+  section{padding:72px 0}
+  .nav-links{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;background:#fff;border:1px solid var(--line);
+    border-radius:22px;padding:18px;flex-direction:column;gap:4px;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 14px;border-radius:12px}
+  .nav-links a:hover{background:var(--paper)}
+  .burger{display:block}
+  .nav-cta{display:none}
+  .hero{padding-top:132px}
+  .work-grid{grid-template-columns:1fr}
+  .chip-wa{left:2px;bottom:-26px}
+  .chip-rating{right:2px;top:-26px}
+  .mobile-bar{display:flex}
+  footer{padding-bottom:130px}
+}
+@media(max-width:520px){
+  .svc-grid,.process-grid,.stats{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .hero-ctas .btn{flex:1;justify-content:center}
+  .shot{height:225px}
+  .contact{border-radius:26px}
+  form{padding:24px 20px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Pixel Force","founder":{"@type":"Person","name":"Faisal"},"telephone":"+92 320 4783912","address":{"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"10"}}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="#top"><span class="logo-mark"><svg viewBox="0 0 64 64" role="img" aria-label="Pixel Force logo"><defs><linearGradient id="pfGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9f1239"/><stop offset=".55" stop-color="#d9b36c"/><stop offset="1" stop-color="#e8c987"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="17" fill="url(#pfGrad)"/><rect x="2" y="2" width="60" height="60" rx="17" fill="none" stroke="rgba(255,255,255,.35)"/><ellipse cx="22" cy="10" rx="26" ry="13" fill="rgba(255,255,255,.20)"/><path d="M21 48V16h13a10.5 10.5 0 0 1 0 21h-7.5v11z" fill="#fff"/><path d="M26.5 21.5H34a5 5 0 0 1 0 10h-7.5z" fill="url(#pfGrad)"/><rect x="45" y="12" width="7.5" height="7.5" rx="2" fill="#f0d9a0"/><rect x="53.5" y="22" width="5.5" height="5.5" rx="1.6" fill="#ffd6a5"/><rect x="47" y="30" width="4.5" height="4.5" rx="1.4" fill="rgba(255,255,255,.85)"/><rect x="54" y="10" width="3.6" height="3.6" rx="1.1" fill="rgba(255,255,255,.7)"/></svg></span><span class="word">Pixel <em>Force</em><small>Digital Agency · Lahore</small></span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a>
+      <a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn btn-dark nav-cta" href="https://wa.me/923204783912?text=Assalam-o-Alaikum%20Pixel%20Force%20team%2C%20I%20want%20a%20free%20homepage%20demo%20for%20my%20business." target="_blank" rel="noopener">Free Demo →</a>
+    <button class="burger" id="burger" aria-label="Open menu">☰</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> Available for new projects</span>
+      <h1>We build websites that turn visitors into <span class="grad">customers</span> — <span class="serif">not just clicks.</span></h1>
+      <p class="lead">We are <b style="color:#fff">Pixel Force</b>, a digital agency in Lahore. We design premium business websites, online stores and WhatsApp ordering systems for shops, manufacturers and local brands — mobile-first, and built to sell.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="https://wa.me/923204783912?text=Assalam-o-Alaikum%20Pixel%20Force%20team%2C%20I%20want%20a%20free%20homepage%20demo%20for%20my%20business." target="_blank" rel="noopener">Get a free homepage demo</a>
+        <a class="btn btn-ghost" href="#work">See our work ↓</a>
+      </div>
+      <div class="hero-proof">
+        <span><b>Free demo</b> before you pay</span>
+        </div>
+    </div>
+    <div class="hero-visual">
+      <div class="mock" aria-hidden="true">
+        <div class="mock-bar"><i></i><i></i><i></i></div>
+        <div class="mock-screen">
+          <span class="tag">Your business, premium online</span>
+          <h3>A website your customers trust in 3 seconds.</h3>
+          <p>Products, prices on WhatsApp, tap-to-call and directions — everything one thumb away.</p>
+          <span class="mock-btn">Ask Price on WhatsApp</span>
+          <div class="mock-cards"><div></div><div></div><div></div></div>
+        </div>
+      </div>
+      <div class="float-chip chip-rating"><span class="stars">★★★★★</span><span>5.0 rating<small>Pixel Force on Google</small></span></div>
+      <div class="float-chip chip-wa"><span class="wa-ico">✆</span><span>New enquiry received<small>“Assalam-o-Alaikum, price please?”</small></span></div>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack">
+    <span>Premium Websites</span><span>Online Stores</span><span>WhatsApp Ordering</span><span>Google Business Profile</span>
+    <span>Local SEO</span><span>30-Day Shorts &amp; Reels</span><span>Website Redesign</span><span>Restaurant Ordering</span>
+  </div></div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Selected Work</span>
+      <h2>Recent projects, <span class="serif" style="color:var(--burgundy)">real businesses.</span></h2>
+      <p>Every build is mobile-first, WhatsApp-ready and designed to make a local business look like the premium choice in its market.</p>
+    </div>
+    <div class="filters reveal" id="filters">
+      <button class="active" data-filter="all">All work</button>
+      <button data-filter="website">Websites</button>
+      <button data-filter="store">Stores &amp; Catalogues</button>
+      <button data-filter="content">Content Systems</button>
+    </div>
+    <div class="work-grid" id="workGrid">
+
+      <article class="project reveal" data-cat="store website">
+        <div class="shot s1"><div class="browser"><i></i><i></i><i></i><em>Ask Price</em></div>
+          <span class="cat">Home Appliances · Gujranwala</span><h3>Sabro Home Appliances</h3></div>
+        <div class="project-body">
+          <p>Complete premium redesign of a live appliance store — gas hobs, geysers, kitchen hoods and washing machines in one fast, mobile-first catalogue.</p>
+          <div class="tags"><span>35 products</span><span>4 categories</span><span>WhatsApp enquiries</span><span>Shopify checkout</span></div>
+          <div class="result">Full catalogue rebuilt and published live with checkout handing off to the existing store.</div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-cat="store website">
+        <div class="shot s2"><div class="browser"><i></i><i></i><i></i><em>Search products</em></div>
+          <span class="cat">Multi-Page Template · Appliances &amp; Sanitary</span><h3>Home Solutions Platform</h3></div>
+        <div class="project-body">
+          <p>A reusable premium website system for appliance, kitchen, tiles and sanitary businesses — every category, product and brand gets its own page.</p>
+          <div class="tags"><span>38 pages</span><span>Search &amp; filters</span><span>SEO schema</span><span>WhatsApp-first</span></div>
+          <div class="result">One system that can be rebranded for any showroom in days, not weeks.</div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-cat="website">
+        <div class="shot s3"><div class="browser"><i></i><i></i><i></i><em>Explore</em></div>
+          <span class="cat">Real Estate / Development</span><h3>Altone Park</h3></div>
+        <div class="project-body">
+          <p>A modern Next.js website for a property development brand, built and deployed with an automated publishing pipeline.</p>
+          <div class="tags"><span>Next.js</span><span>Responsive</span><span>Auto-deploy</span></div>
+          <div class="result">Real production build, verified live on its front-view URL.</div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-cat="website">
+        <div class="shot s4"><div class="browser"><i></i><i></i><i></i><em>Get a quote</em></div>
+          <span class="cat">Energy Company</span><h3>Enervox Energy</h3></div>
+        <div class="project-body">
+          <p>Corporate website for an energy company — clean, credible and fast, presenting services with a professional first impression.</p>
+          <div class="tags"><span>Corporate site</span><span>Fast loading</span><span>Mobile-first</span></div>
+          <div class="result">Published and verified live for client review.</div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-cat="website">
+        <div class="shot s5"><div class="browser"><i></i><i></i><i></i><em>Book a visit</em></div>
+          <span class="cat">Veterinary Clinic</span><h3>Anatomy Pets Clinic</h3></div>
+        <div class="project-body">
+          <p>A friendly, trustworthy clinic website that makes services clear and booking a visit effortless for pet owners.</p>
+          <div class="tags"><span>Clinic website</span><span>Standalone build</span><span>Responsive</span></div>
+          <div class="result">Homepage rebuilt as a standalone page and verified live.</div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-cat="content">
+        <div class="shot s6"><div class="browser"><i></i><i></i><i></i><em>▶ Watch Shorts</em></div>
+          <span class="cat">Content System · YouTube + TikTok</span><h3>The Rich Habit — 30-Day Shorts</h3></div>
+        <div class="project-body">
+          <p>A complete 30-day short-form content engine: scripts, production, custom covers, SEO titles, descriptions, hashtags and scheduling.</p>
+          <div class="tags"><span>30 videos</span><span>YouTube + TikTok</span><span>SEO every upload</span><span>US audience</span></div>
+          <div class="result">30/30 videos produced and scheduled on both platforms with custom covers.</div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker" style="color:var(--champagne)">What We Do</span>
+      <h2>Everything your business needs to <span class="serif" style="color:var(--champagne)">win online.</span></h2>
+      <p>One partner for your website, your Google presence and your daily content — no juggling freelancers.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal"><div class="ico">◈</div><h3>Premium Business Websites</h3><p>Modern, fast, mobile-first websites for shops, manufacturers and service businesses.</p></div>
+      <div class="svc reveal"><div class="ico">🛒</div><h3>E-commerce / Online Stores</h3><p>Complete stores with products, cart and checkout — ready to take orders.</p></div>
+      <div class="svc reveal"><div class="ico">🍽</div><h3>Restaurant Ordering Systems</h3><p>Menus and online ordering that send orders straight to your WhatsApp.</p></div>
+      <div class="svc reveal"><div class="ico">✆</div><h3>WhatsApp Ordering &amp; Enquiries</h3><p>Ask-price buttons, tap-to-call and pre-filled messages on every product.</p></div>
+      <div class="svc reveal"><div class="ico">↻</div><h3>Website Redesign</h3><p>Turn an outdated site into a premium one your customers actually trust.</p></div>
+      <div class="svc reveal"><div class="ico">W</div><h3>WordPress Development</h3><p>Flexible WordPress builds you can update yourself, with training included.</p></div>
+      <div class="svc reveal"><div class="ico">◎</div><h3>Google Business Profile</h3><p>Setup and optimisation so nearby customers find you first on Google Maps.</p></div>
+      <div class="svc reveal"><div class="ico">▶</div><h3>30-Day Shorts &amp; Reels</h3><p>A full month of daily short videos — scripted, produced, captioned and scheduled.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">How It Works</span>
+      <h2>See it first. <span class="serif" style="color:var(--burgundy)">Then decide.</span></h2>
+      <p>No blind payments, no vague promises. You see your actual homepage before you commit to anything.</p>
+    </div>
+    <div class="process-grid">
+      <div class="step reveal"><h3>Free homepage demo</h3><p>Send us your business name and products on WhatsApp. We design your real homepage — free.</p></div>
+      <div class="step reveal"><h3>You approve the design</h3><p>Love it? We finalise pages, products and content together. Don't love it? You pay nothing.</p></div>
+      <div class="step reveal"><h3>Build &amp; launch</h3><p>Full website built, tested on mobile, connected to WhatsApp and Google — then published live.</p></div>
+      <div class="step reveal"><h3>Grow every month</h3><p>Add Google profile optimisation, local SEO and a 30-day Shorts package to keep enquiries coming.</p></div>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><b>5.0<em>★</em></b><span>Google rating · 10 reviews</span></div>
+      <div class="stat"><b>38<em>+</em></b><span>Pages in flagship template</span></div>
+      <div class="stat"><b>60</b><span>Videos scheduled in one system</span></div>
+      <div class="stat"><b>100<em>%</em></b><span>Mobile-first, always</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="packages" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Packages</span>
+      <h2>Simple offers, <span class="serif" style="color:var(--burgundy)">serious results.</span></h2>
+      <p>Start with the free demo. Upgrade only when you see the value with your own eyes.</p>
+    </div>
+    <div class="pkg-grid">
+      <div class="pkg reveal">
+        <h3>Free Homepage Demo</h3>
+        <p class="for">For businesses that want proof before paying anything.</p>
+        <ul>
+          <li>Your real homepage, designed free</li>
+          <li>Your logo, products &amp; colours</li>
+          <li>WhatsApp enquiry button included</li>
+          <li>No obligation to continue</li>
+        </ul>
+        <a class="btn btn-outline" href="https://wa.me/923204783912?text=Assalam-o-Alaikum%20Pixel%20Force%20team%2C%20I%20want%20my%20free%20homepage%20demo." target="_blank" rel="noopener">Claim free demo</a>
+      </div>
+      <div class="pkg featured reveal">
+        <span class="badge">Most Popular</span>
+        <h3>Premium Website</h3>
+        <p class="for">A complete website that makes your business the premium choice.</p>
+        <ul>
+          <li>Multi-page premium design</li>
+          <li>Full product / service catalogue</li>
+          <li>WhatsApp ask-price on every item</li>
+          <li>Google Business Profile setup</li>
+          <li>Mobile-first + basic SEO</li>
+          <li>50% advance, 50% on launch</li>
+        </ul>
+        <a class="btn btn-gold" href="https://wa.me/923204783912?text=Assalam-o-Alaikum%20Pixel%20Force%20team%2C%20I%20want%20a%20premium%20website%20for%20my%20business." target="_blank" rel="noopener">Start your website</a>
+      </div>
+      <div class="pkg reveal">
+        <h3>30-Day Shorts &amp; Reels</h3>
+        <p class="for">Daily short videos that keep your business in front of customers.</p>
+        <ul>
+          <li>30 videos, one for every day</li>
+          <li>Scripts, covers &amp; captions done</li>
+          <li>SEO titles, tags &amp; hashtags</li>
+          <li>Scheduled on YouTube / TikTok / Reels</li>
+        </ul>
+        <a class="btn btn-outline" href="https://wa.me/923204783912?text=Assalam-o-Alaikum%20Pixel%20Force%20team%2C%20I%20want%20the%2030-day%20Shorts%20%26%20Reels%20package." target="_blank" rel="noopener">Get 30 days of content</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-inline:auto;text-align:center">
+      <span class="kicker">FAQ</span>
+      <h2>Questions, <span class="serif" style="color:var(--burgundy)">answered.</span></h2>
+    </div>
+    <div class="faq reveal">
+      <div class="faq-item"><button>Is the homepage demo really free?<span>+</span></button>
+        <div class="faq-a"><p>Yes. We design your actual homepage with your business name, products and colours so you can judge the quality yourself. If you don't like it, you pay nothing and we part as friends.</p></div></div>
+      <div class="faq-item"><button>How long does a full website take?<span>+</span></button>
+        <div class="faq-a"><p>Most business websites launch within 1–2 weeks after you approve the demo and share your product details and photos. Larger catalogues are scheduled clearly before we start.</p></div></div>
+      <div class="faq-item"><button>Will customers be able to order on WhatsApp?<span>+</span></button>
+        <div class="faq-a"><p>Yes — that's the core of every build. Each product gets an “Ask Price” / order button that opens WhatsApp with the product name already typed, plus tap-to-call and directions.</p></div></div>
+      <div class="faq-item"><button>We are not in Lahore. Can we still work together?<span>+</span></button>
+        <div class="faq-a"><p>Absolutely. Pixel Force is based in Lahore and works with businesses across Pakistan — everything from demo to launch happens over WhatsApp and calls.</p></div></div>
+      <div class="faq-item"><button>How do payments work?<span>+</span></button>
+        <div class="faq-a"><p>Simple and safe: 50% advance to start the full build after you approve the free demo, and the remaining 50% only when your website is live.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <h2>Your customers are searching. <span class="serif" style="color:var(--champagne)">Be the business they find.</span></h2>
+        <p>Tell us about your business and we'll design your free homepage demo. One message is all it takes to start.</p>
+        <div class="contact-points">
+          <div><span class="ic">✆</span><a href="tel:+923204783912">+92 320 4783912</a></div>
+          <div><span class="ic">◎</span><span>LDA Roundabout, Main Ferozpur Road, Gajjumatta, Lahore</span></div>
+          <div><span class="ic">◷</span><span>Mon–Fri · 9 AM – 6 PM PKT</span></div>
+          <div><span class="ic">★</span><span>5.0 rated · 10 Google reviews</span></div>
+        </div>
+      </div>
+      <form id="leadForm">
+        <h3>Get your free demo</h3>
+        <p>Fill this in — it opens WhatsApp with your message ready to send.</p>
+        <label for="fName">Your name</label>
+        <input id="fName" type="text" placeholder="e.g. Ahmed" autocomplete="name">
+        <label for="fBiz">Business name</label>
+        <input id="fBiz" type="text" placeholder="e.g. Ahmed Electronics, Gujranwala">
+        <label for="fService">Service needed</label>
+        <select id="fService">
+          <option>Free homepage demo</option>
+          <option>Premium business website</option>
+          <option>Online store / e-commerce</option>
+          <option>Website redesign</option>
+          <option>Google Business Profile</option>
+          <option>30-Day Shorts &amp; Reels package</option>
+        </select>
+        <label for="fMsg">Anything else? (optional)</label>
+        <textarea id="fMsg" placeholder="Products you sell, city, current website link…"></textarea>
+        <button class="btn" type="submit">Send on WhatsApp →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="logo" href="#top"><span class="logo-mark"><svg viewBox="0 0 64 64" role="img" aria-label="Pixel Force logo"><defs><linearGradient id="pfGrad2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9f1239"/><stop offset=".55" stop-color="#d9b36c"/><stop offset="1" stop-color="#e8c987"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="17" fill="url(#pfGrad2)"/><rect x="2" y="2" width="60" height="60" rx="17" fill="none" stroke="rgba(255,255,255,.35)"/><ellipse cx="22" cy="10" rx="26" ry="13" fill="rgba(255,255,255,.20)"/><path d="M21 48V16h13a10.5 10.5 0 0 1 0 21h-7.5v11z" fill="#fff"/><path d="M26.5 21.5H34a5 5 0 0 1 0 10h-7.5z" fill="url(#pfGrad2)"/><rect x="45" y="12" width="7.5" height="7.5" rx="2" fill="#f0d9a0"/><rect x="53.5" y="22" width="5.5" height="5.5" rx="1.6" fill="#ffd6a5"/><rect x="47" y="30" width="4.5" height="4.5" rx="1.4" fill="rgba(255,255,255,.85)"/><rect x="54" y="10" width="3.6" height="3.6" rx="1.1" fill="rgba(255,255,255,.7)"/></svg></span><span class="word">Pixel <em>Force</em><small>Digital Agency · Lahore</small></span></a>
+    <p>© <span id="year"></span> Pixel Force. Premium websites, stores &amp; content for growing businesses.</p>
+    <div class="foot-links">
+      <a href="#work">Work</a><a href="#services">Services</a>
+      <a href="https://wa.me/923204783912" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="tel:+923204783912">Call</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="demo" href="#contact">Free Demo</a>
+  <a class="wa" href="https://wa.me/923204783912?text=Assalam-o-Alaikum%20Pixel%20Force%20team%2C%20I%20want%20a%20free%20homepage%20demo%20for%20my%20business." target="_blank" rel="noopener">WhatsApp</a>
+  <a href="tel:+923204783912">Call</a>
+</div>
+
+<script>
+// Duplicate marquee for seamless loop
+const track=document.getElementById('marqueeTrack');
+track.innerHTML+=track.innerHTML;
+
+// Mobile menu
+const burger=document.getElementById('burger'),navLinks=document.getElementById('navLinks');
+burger.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+
+// Work filters
+const filterBtns=document.querySelectorAll('#filters button');
+const projects=document.querySelectorAll('#workGrid .project');
+filterBtns.forEach(btn=>btn.addEventListener('click',()=>{
+  filterBtns.forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const f=btn.dataset.filter;
+  projects.forEach(p=>p.classList.toggle('hide',f!=='all'&&!p.dataset.cat.split(' ').includes(f)));
+}));
+
+// FAQ accordion
+document.querySelectorAll('.faq-item button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.parentElement,answer=item.querySelector('.faq-a'),open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-a').style.maxHeight='0';});
+    if(!open){item.classList.add('open');answer.style.maxHeight=answer.scrollHeight+'px';}
+  });
+});
+
+// Scroll reveal
+const revealEls=document.querySelectorAll('.reveal');
+const showAll=()=>revealEls.forEach(el=>el.classList.add('in'));
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(entries=>entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+  }),{threshold:.05,rootMargin:'0px 0px -4% 0px'});
+  revealEls.forEach(el=>io.observe(el));
+  setTimeout(showAll,2200); // failsafe: content must never stay blank
+}else{showAll();}
+
+// WhatsApp lead form
+document.getElementById('leadForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('fName').value.trim();
+  const biz=document.getElementById('fBiz').value.trim();
+  const svc=document.getElementById('fService').value;
+  const msg=document.getElementById('fMsg').value.trim();
+  let text='Assalam-o-Alaikum Pixel Force team,';
+  if(name)text+=' This is '+name+'.';
+  if(biz)text+=' Our business is '+biz+'.';
+  text+=' We need: '+svc+'.';
+  if(msg)text+=' '+msg;
+  window.open('https://wa.me/923204783912?text='+encodeURIComponent(text),'_blank');
+});
+
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
